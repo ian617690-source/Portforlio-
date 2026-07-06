@@ -1,0 +1,227 @@
+
+
+Portfolio · HTML
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ian Mutethia | Web Developer & AI Language Specialist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        html { scroll-behavior: smooth; }
+        .gradient-text {
+            background: linear-gradient(45deg, #3b82f6, #8b5cf6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans">
+ 
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="text-2xl font-bold gradient-text">IAN MUTETHIA.</div>
+                <div class="hidden md:flex space-x-8 font-medium">
+                    <a href="#home" class="hover:text-blue-600 transition">Home</a>
+                    <a href="#about" class="hover:text-blue-600 transition">About</a>
+                    <a href="#services" class="hover:text-blue-600 transition">Services</a>
+                    <a href="#projects" class="hover:text-blue-600 transition">Projects</a>
+                    <a href="#contact" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">Contact Me</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-slate-600">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 p-4 space-y-4 flex flex-col text-center">
+            <a href="#home" class="block py-2 hover:text-blue-600">Home</a>
+            <a href="#about" class="block py-2 hover:text-blue-600">About</a>
+            <a href="#services" class="block py-2 hover:text-blue-600">Services</a>
+            <a href="#projects" class="block py-2 hover:text-blue-600">Projects</a>
+            <a href="#contact" class="block py-2 text-blue-600 font-bold">Contact Me</a>
+        </div>
+    </nav>
+ 
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-20 px-4">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-12">
+            <div class="md:w-1/2 text-center md:text-left">
+                <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mb-6">
+                    Hello, I'm <span class="gradient-text">Ian Mutethia</span>
+                </h1>
+                <p class="text-lg text-slate-600 mb-8 leading-relaxed">
+                    A Nairobi-based web developer and language specialist. I build fast, custom websites, and bring bilingual precision to translation, transcription, and AI data annotation work across English and Swahili.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#contact" class="px-8 py-4 bg-blue-600 text-white rounded-full font-semibold hover:bg-blue-700 shadow-lg shadow-blue-200 transition-all transform hover:-translate-y-1 text-center">Hire Me Now</a>
+                    <a href="#about" class="px-8 py-4 border border-slate-300 rounded-full font-semibold hover:bg-slate-100 transition-all text-center">Learn More</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <div class="relative w-64 h-64 md:w-80 md:h-80">
+                    <div class="absolute inset-0 bg-blue-400 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob"></div>
+                    <div class="absolute inset-0 bg-purple-400 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-2000"></div>
+                    <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Ian" alt="Ian Mutethia" class="relative rounded-full bg-white border-4 border-white shadow-2xl w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+ 
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">About Me</h2>
+            <div class="w-16 h-1 bg-blue-600 mx-auto mb-8"></div>
+            <p class="text-slate-600 text-lg leading-relaxed">
+                I hold a BA in Literature from Karatina University and work across web development, brand design, and language services. My technical stack is HTML, CSS, and JavaScript, deployed on GitHub Pages, with design work in Figma, Illustrator, and Photoshop. As a native English and Swahili speaker, I also take on translation, transcription, document review, and remote AI training and annotation work. Whether it's a client website or a nuanced piece of bilingual content, I bring the same attention to detail to every project.
+            </p>
+        </div>
+    </section>
+ 
+    <!-- Services Section -->
+    <section id="services" class="py-20 px-4 bg-slate-50">
+        <div class="max-w-6xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">What I Do</h2>
+            <div class="w-16 h-1 bg-blue-600 mx-auto mb-12"></div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="p-8 bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all group border border-slate-100">
+                    <div class="w-14 h-14 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center mx-auto mb-6 group-hover:bg-blue-600 group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-laptop-code text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Web Development</h3>
+                    <p class="text-slate-600">Building responsive, branded websites with HTML, CSS, and JavaScript — from booking forms to full multi-section client sites, deployed and ready to go live.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="p-8 bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all group border border-slate-100">
+                    <div class="w-14 h-14 bg-purple-100 text-purple-600 rounded-lg flex items-center justify-center mx-auto mb-6 group-hover:bg-purple-600 group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-language text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Swahili-English Translation</h3>
+                    <p class="text-slate-600">Native-level bilingual translation, transcription, and document review, backed by a Literature background for nuanced, accurate language work.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="p-8 bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all group border border-slate-100">
+                    <div class="w-14 h-14 bg-emerald-100 text-emerald-600 rounded-lg flex items-center justify-center mx-auto mb-6 group-hover:bg-emerald-600 group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-robot text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Data Annotation & AI Training</h3>
+                    <p class="text-slate-600">Remote AI training, data annotation, and evaluation work across leading platforms, bringing careful judgment and consistency to every task.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+ 
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 px-4 bg-white">
+        <div class="max-w-6xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Selected Projects</h2>
+            <div class="w-16 h-1 bg-blue-600 mx-auto mb-12"></div>
+ 
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-left">
+                <!-- Project 1 -->
+                <div class="p-8 bg-slate-50 rounded-2xl border border-slate-100 hover:shadow-xl transition-all">
+                    <h3 class="text-xl font-bold mb-3">Lashed and Bloomed — Client Website</h3>
+                    <p class="text-slate-600 mb-4">Built and deployed a full business site for a lash extension studio in Nairobi, including custom domain setup and DNS configuration (Namecheap → GitHub Pages), a Google Maps location embed, and a functional inquiry form. Also designed a companion promotional price-list graphic for social and print use.</p>
+                    <a href="#" class="text-blue-600 font-semibold hover:underline">View Live Site &rarr;</a>
+                </div>
+                <!-- Project 2 -->
+                <div class="p-8 bg-slate-50 rounded-2xl border border-slate-100 hover:shadow-xl transition-all">
+                    <h3 class="text-xl font-bold mb-3">Interactive Birthday Experience — Personal Web App</h3>
+                    <p class="text-slate-600 mb-4">An 8-screen single-page application built as a personalized digital experience, featuring smooth crossfade transitions between screens, a live countdown timer, a polaroid-style photo grid, embedded video, and a looping audio track. Deployed on GitHub Pages. Demonstrates custom animation sequencing and multi-media integration in vanilla JavaScript.</p>
+                    <a href="#" class="text-blue-600 font-semibold hover:underline">View Live Site &rarr;</a>
+                </div>
+                <!-- Project 3 -->
+                <div class="p-8 bg-slate-50 rounded-2xl border border-slate-100 hover:shadow-xl transition-all">
+                    <h3 class="text-xl font-bold mb-3">Pixel-Art Quiz Game — Interactive Web Experience</h3>
+                    <p class="text-slate-600 mb-4">A browser-based quiz game with a custom anime-inspired pixel-art aesthetic, embedded background audio, and a narrative reveal sequence. Built to show how interactive, game-like UX can be layered onto a simple front-end stack.</p>
+                    <a href="#" class="text-blue-600 font-semibold hover:underline">View Live Site &rarr;</a>
+                </div>
+                <!-- Project 4 -->
+                <div class="p-8 bg-slate-50 rounded-2xl border border-slate-100 hover:shadow-xl transition-all">
+                    <h3 class="text-xl font-bold mb-3">Interactive Proposal Page — Multi-Screen Web Experience</h3>
+                    <p class="text-slate-600 mb-4">A playful, multi-screen interactive page built around a single conversational prompt, using progressive reveal and transition animations to guide the user through a sequence of screens. A compact example of narrative-driven front-end design.</p>
+                    <a href="#" class="text-blue-600 font-semibold hover:underline">View Live Site &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+ 
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-4 bg-white">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">Get In Touch</h2>
+                <div class="w-16 h-1 bg-blue-600 mx-auto"></div>
+                <p class="text-slate-600 mt-4">ian617690@gmail.com</p>
+            </div>
+            
+            <div class="bg-slate-50 p-8 rounded-3xl border border-slate-200 shadow-inner">
+                <form id="contact-form" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="flex flex-col">
+                        <label class="text-sm font-semibold text-slate-700 mb-2">Full Name</label>
+                        <input type="text" placeholder="John Doe" class="px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition">
+                    </div>
+                    <div class="flex flex-col">
+                        <label class="text-sm font-semibold text-slate-700 mb-2">Email Address</label>
+                        <input type="email" placeholder="john@example.com" class="px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition">
+                    </div>
+                    <div class="flex flex-col md:col-span-2">
+                        <label class="text-sm font-semibold text-slate-700 mb-2">Message</label>
+                        <textarea rows="4" placeholder="Tell me about your project..." class="px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition"></textarea>
+                    </div>
+                    <div class="md:col-span-2">
+                        <button type="submit" class="w-full py-4 bg-blue-600 text-white rounded-lg font-bold hover:bg-blue-700 transition-all shadow-lg shadow-blue-200">Send Message</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+ 
+    <!-- Footer -->
+    <footer class="py-12 bg-slate-900 text-slate-400 px-4 text-center">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-2xl font-bold text-white mb-6">IAN MUTETHIA.</div>
+            <div class="flex justify-center space-x-6 mb-8">
+                <a href="#" class="hover:text-white transition"><i class="fa-brands fa-github text-2xl"></i></a>
+                <a href="#" class="hover:text-white transition"><i class="fa-brands fa-linkedin text-2xl"></i></a>
+                <a href="#" class="hover:text-white transition"><i class="fa-brands fa-whatsapp text-2xl"></i></a>
+                <a href="#" class="hover:text-white transition"><i class="fa-brands fa-instagram text-2xl"></i></a>
+            </div>
+            <p class="text-sm">&copy; 2026 Ian Mutethia. All rights reserved.</p>
+        </div>
+    </footer>
+ 
+    <script>
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-button');
+        const menu = document.getElementById('mobile-menu');
+ 
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+ 
+        // Close menu when clicking a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+ 
+        // Form Submission Logic
+        document.getElementById('contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Thank you! Your message has been sent (This is a demo simulation).');
+        });
+    </script>
+</body>
+</html>
+ 
